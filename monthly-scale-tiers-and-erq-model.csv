@@ -1,0 +1,4 @@
+Phase,Monthly_Target_BDT_Crore,Monthly_Target_BDT,Assumed_USD_BDT_Rate,Gross_USD_Inflow,Max_ERQ_Retention_50pct_USD,Mandatory_BDT_Encashment_50pct_USD,Encashed_BDT_Amount
+Phase 1: Initial Tranche,10,100000000,120.0,833333.33,416666.67,416666.67,50000000
+Phase 2: Expansion,50,500000000,120.0,4166666.67,2083333.33,2083333.33,250000000
+Phase 3: Full Scale,100,1000000000,120.0,8333333.33,4166666.67,4166666.67,500000000

@@ -1,0 +1,31 @@
+Market_Region,End_Market_Country,Contracted_Paying_Entity,Treasury_Hub_Country,Platform_Channel,Sanctions_Status
+North America,United States,Google LLC / Alphabet Inc. / Microsoft Corp.,United States,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+North America,Canada,Google LLC / Microsoft Corp.,United States,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Europe & UK,United Kingdom,Google Ireland Ltd. / Microsoft Ireland Operations Ltd.,Ireland,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Europe & UK,Ireland,Google Ireland Ltd. / Microsoft Ireland Operations Ltd.,Ireland,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Europe & UK,Germany,Google Ireland Ltd. / Microsoft Ireland Operations Ltd.,Ireland,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Europe & UK,France,Google Ireland Ltd. / Microsoft Ireland Operations Ltd.,Ireland,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Europe & UK,Netherlands,Google Ireland Ltd. / Microsoft Ireland Operations Ltd.,Ireland,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Europe & UK,Sweden,Google Ireland Ltd. / Microsoft Ireland Operations Ltd.,Ireland,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Europe & UK,Spain,Google Ireland Ltd. / Microsoft Ireland Operations Ltd.,Ireland,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Europe & UK,Italy,Google Ireland Ltd. / Microsoft Ireland Operations Ltd.,Ireland,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Europe & UK,Switzerland,Google Ireland Ltd. / Microsoft Ireland Operations Ltd.,Ireland,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Europe & UK,Poland,Google Ireland Ltd. / Microsoft Ireland Operations Ltd.,Ireland,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Asia-Pacific,Singapore,Google Asia Pacific Pte. Ltd. / Microsoft Regional Sales Pte. Ltd.,Singapore,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Asia-Pacific,Japan,Google Asia Pacific Pte. Ltd. / Microsoft Regional Sales Pte. Ltd.,Singapore,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Asia-Pacific,South Korea,Google Asia Pacific Pte. Ltd. / Microsoft Regional Sales Pte. Ltd.,Singapore,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Asia-Pacific,Australia,Google Asia Pacific Pte. Ltd. / Microsoft Regional Sales Pte. Ltd.,Singapore,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Asia-Pacific,India,Google Asia Pacific Pte. Ltd. / Microsoft Regional Sales Pte. Ltd.,Singapore,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Asia-Pacific,Malaysia,Google Asia Pacific Pte. Ltd. / Microsoft Regional Sales Pte. Ltd.,Singapore,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Asia-Pacific,Indonesia,Google Asia Pacific Pte. Ltd. / Microsoft Regional Sales Pte. Ltd.,Singapore,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Asia-Pacific,Thailand,Google Asia Pacific Pte. Ltd. / Microsoft Regional Sales Pte. Ltd.,Singapore,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Asia-Pacific,Vietnam,Google Asia Pacific Pte. Ltd. / Microsoft Regional Sales Pte. Ltd.,Singapore,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Asia-Pacific,Philippines,Google Asia Pacific Pte. Ltd. / Microsoft Regional Sales Pte. Ltd.,Singapore,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Middle East,United Arab Emirates,Google Ireland Ltd. / Microsoft Regional Sales Pte. Ltd.,Ireland / Singapore,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Middle East,Saudi Arabia,Google Ireland Ltd. / Microsoft Regional Sales Pte. Ltd.,Ireland / Singapore,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Middle East,Qatar,Google Ireland Ltd. / Microsoft Regional Sales Pte. Ltd.,Ireland / Singapore,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Middle East,Kuwait,Google Ireland Ltd. / Microsoft Regional Sales Pte. Ltd.,Ireland / Singapore,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Middle East,Bahrain,Google Ireland Ltd. / Microsoft Regional Sales Pte. Ltd.,Ireland / Singapore,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Latin America,Brazil,Google LLC / Microsoft Corp.,United States,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Africa,South Africa,Google Ireland Ltd. / Microsoft Ireland Operations Ltd.,Ireland,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
+Europe & UK,Norway,Google Ireland Ltd. / Microsoft Ireland Operations Ltd.,Ireland,Google Play / Cloud / Azure Marketplace,Cleared - Tier 1
